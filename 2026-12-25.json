@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "date": "2026-12-25",
+  "evenements": [
+    {
+      "titre": "Ormuz : Donald Trump menace de nouveau l'Iran, deux pétroliers en feu selon Téhéran",
+      "region": "Moyen-Orient",
+      "lieu": "Détroit d'Ormuz, entre l'Iran et Oman",
+      "faits": "Le 24 décembre 2026, Donald Trump a déclaré que l'Iran n'existerait plus très longtemps s'il ne coopérait pas, tout en disant ne pas avoir de projet d'action immédiat. Le 25 décembre, la marine iranienne a affirmé que deux pétroliers avaient explosé et pris feu dans l'est du détroit d'Ormuz ; cette annonce n'est pas confirmée de source indépendante. Les versions s'opposent : Washington assure contrôler le détroit et l'avoir sécurisé par son blocus naval, alors qu'Al Jazeera décrit des explosions presque quotidiennes de navires sur des mines posées par l'Iran.",
+      "analyse": "Ormuz est un point de passage obligé : environ un quart du commerce mondial de pétrole y transitait avant la guerre. Face à une marine américaine bien plus puissante, l'Iran mène une stratégie asymétrique : des mines peu coûteuses suffisent à rendre la route dangereuse. Contrôler un détroit ne consiste donc pas seulement à y avoir des navires, il faut aussi rassurer les armateurs. La bataille se joue également dans les récits, chaque camp voulant paraître maître du passage. À retenir : le faible n'a pas besoin de gagner, il lui suffit d'empêcher le fort de garantir la sécurité.",
+      "chapitre": "Faire la guerre, faire la paix",
+      "source": {
+        "nom": "Al Jazeera",
+        "lien": "https://aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027"
+      }
+    },
+    {
+      "titre": "La Finlande convoque l'ambassadeur russe après avoir abattu un probable missile de croisière",
+      "region": "Europe",
+      "lieu": "Helsinki et Pihtipudas, Finlande",
+      "faits": "Le 25 décembre 2026, la Finlande a convoqué l'ambassadeur de Russie. Le président Alexander Stubb a annoncé que l'engin abattu le 23 décembre près de Pihtipudas, dans le centre du pays, était très probablement un missile de croisière russe Kh-101 chargé d'explosifs. Venu de Russie, il avait été suivi pendant 35 minutes par des avions de chasse, et sa destruction n'a fait aucune victime. Helsinki précise que rien n'indique à ce stade un acte délibéré ; le Kremlin a refusé de commenter avant la fin d'une enquête.",
+      "analyse": "La Finlande partage 1 340 km de frontière avec la Russie et a rejoint l'Otan en 2023, rompant avec une longue tradition de non-alignement militaire. L'incident montre comment une guerre peut déborder sur des États qui n'y participent pas. L'article 5 de l'Otan prévoit une défense collective en cas d'attaque armée, mais il ne se déclenche pas automatiquement après un incident. Helsinki combine donc fermeté, avec le tir et la convocation, et prudence, en écartant pour l'instant l'idée d'une attaque volontaire. À retenir : dissuader, c'est montrer qu'on peut répondre sans provoquer l'escalade.",
+      "chapitre": "Faire la guerre, faire la paix",
+      "source": {
+        "nom": "France 24 avec AFP",
+        "lien": "https://www.france24.com/fr/info-en-continu/20261225-finlande-l-engin-volant-abattu-probablement-un-missile-russe-charg%C3%A9-d-explosifs-selon-helsinki"
+      }
+    },
+    {
+      "titre": "Le Soudan accuse l'Éthiopie après une attaque des paramilitaires depuis la frontière",
+      "region": "Afrique",
+      "lieu": "Gallabat, État de Gedaref, Soudan",
+      "faits": "Le 25 décembre 2026 à l'aube, l'armée soudanaise dit avoir été attaquée dans l'État de Gedaref par des combattants des Forces de soutien rapide (FSR) venus d'Éthiopie. Des sources militaires soudanaises affirment que l'assaut a été repoussé près de Gallabat. Un conseiller du chef de l'armée parle aussi de 107 drones lancés depuis l'Éthiopie contre cinq villes, un chiffre non confirmé de source indépendante. Khartoum accuse Addis-Abeba de soutenir les FSR, ce que l'Éthiopie dément ; la veille, son Premier ministre Abiy Ahmed s'était engagé à empêcher toute attaque depuis son territoire.",
+      "analyse": "Commencée en avril 2023, la guerre du Soudan oppose l'armée régulière à une force paramilitaire puissante : l'État a perdu le monopole de la violence légitime, au sens de Max Weber. Elle a déjà déplacé près de 14 millions de personnes. Si un pays voisin sert de base arrière, la guerre civile s'internationalise et devient plus difficile à arrêter. Le Soudan et l'Éthiopie s'accusent d'ailleurs mutuellement d'aider des rebelles chez l'autre. À retenir : Khartoum se bat aussi sur le terrain diplomatique, en saisissant l'ONU et l'Union africaine.",
+      "chapitre": "Faire la guerre, faire la paix",
+      "source": {
+        "nom": "Al Jazeera",
+        "lien": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
+      }
+    },
+    {
+      "titre": "Cuba : la Chine demande aux États-Unis de cesser leurs menaces d'intervention",
+      "region": "Amériques",
+      "lieu": "La Havane, Washington et Pékin",
+      "faits": "Le 25 décembre 2026, le porte-parole de la diplomatie chinoise, Guo Jiakun, a appelé les États-Unis à cesser immédiatement leurs menaces de recours à la force contre Cuba et à lever blocus et sanctions. La veille, Donald Trump avait dit à NBC News qu'une éventuelle intervention militaire serait tranchée dans les prochaines semaines. Depuis janvier, l'île subit un blocus pétrolier américain presque total, qui provoque coupures de courant et pénuries. Le 24 décembre, Trinité-et-Tobago a rompu ses relations diplomatiques avec La Havane.",
+      "analyse": "Washington considère depuis longtemps les Caraïbes comme sa zone d'influence, une idée qui remonte à la doctrine Monroe de 1823. Cuba, à environ 150 km de la Floride, y fait exception depuis la révolution de 1959. La Chine défend la souveraineté des États et la non-ingérence, ce qui lui permet aussi de se poser en partenaire des pays du Sud face aux États-Unis. Son soutien annoncé reste toutefois politique : elle ne promet pas ici d'aide militaire. À retenir : une petite île peut devenir un enjeu majeur quand deux grandes puissances s'y affrontent indirectement.",
+      "chapitre": null,
+      "source": {
+        "nom": "France 24 avec AFP",
+        "lien": "https://www.france24.com/fr/am%C3%A9riques/20261225-cuba-la-chine-met-en-garde-washington-contre-toute-intervention-militaire"
+      }
+    },
+    {
+      "titre": "Puces électroniques : Pékin menace de riposter à une loi américaine",
+      "region": "Asie",
+      "lieu": "Pékin, Chine, et Washington, États-Unis",
+      "faits": "Le 24 décembre 2026, l'ambassade de Chine à Washington a promis des contre-mesures fermes si les États-Unis adoptent leur loi sur les exportations de puces avancées. Le même jour, le ministère chinois du Commerce a publié un rapport accusant Washington de ne pas respecter les règles de l'OMC. Voté en début de semaine par le Congrès, sans opposition à la Chambre des représentants (331 voix contre 0), le texte maintient pendant au moins 18 mois l'interdiction de vendre à la Chine les puces Blackwell de Nvidia et leurs équivalents. Donald Trump a dit qu'il le signerait, alors que les deux pays viennent de prolonger leur trêve commerciale jusqu'au 10 juillet.",
+      "analyse": "Les puces avancées sont indispensables à l'intelligence artificielle, donc à la puissance économique et militaire. En limitant leur vente, les États-Unis cherchent à conserver leur avance : la connaissance devient une ressource stratégique que l'on protège. La Chine dispose elle aussi d'un levier, les minerais critiques dont l'industrie américaine a besoin. Chacun peut donc transformer la dépendance de l'autre en arme, ce que l'on appelle l'interdépendance militarisée. À retenir : les deux rivaux négocient sur les droits de douane tout en se disputant la maîtrise des technologies.",
+      "chapitre": "L'enjeu de la connaissance",
+      "source": {
+        "nom": "Al Jazeera",
+        "lien": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+      }
+    }
+  ]
+}
