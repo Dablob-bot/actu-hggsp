@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "date": "2026-12-26",
+  "evenements": [
+    {
+      "titre": "Ukraine : la Russie frappe Kiev une heure après la fin de la trêve de Noël",
+      "region": "Europe",
+      "lieu": "Kiev, Ukraine",
+      "faits": "Dans la nuit du 25 au 26 décembre 2026, des missiles balistiques russes ont visé Kiev, un peu plus d'une heure après l'expiration d'un cessez-le-feu de deux jours. L'administration militaire de la capitale compte au moins 11 blessés ; selon le maire, Vitali Klitschko, une infrastructure touchée prive d'eau la rive gauche et une partie de la rive droite. Aucune frappe majeure n'avait été signalée pendant la trêve, mais chaque camp accuse l'autre de l'avoir violée : 3 210 fois en 24 heures selon Moscou, plus de 1 300 fois en deux jours selon Kiev. Deux autres pauses négociées par les États-Unis sont prévues, pour le Nouvel An et le Noël orthodoxe du 7 janvier.",
+      "analyse": "Une trêve n'est pas la paix : elle suspend les combats pour une durée limitée, sans régler les causes du conflit. Kiev et ses alliés demandaient une trêve complète et continue, ce que Moscou a refusé : la Russie garde ainsi la possibilité de reprendre ses frappes à tout moment. Toucher l'eau d'une capitale pèse directement sur la vie des civils, et donc sur la capacité d'une société à tenir. Le rôle de Washington montre qu'un médiateur puissant peut obtenir une pause, mais pas imposer un accord politique. À retenir : cessez-le-feu, armistice et traité de paix sont trois étapes différentes.",
+      "chapitre": "Faire la guerre, faire la paix",
+      "source": {
+        "nom": "BBC",
+        "lien": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+      }
+    },
+    {
+      "titre": "Yémen : un port pétrolier des Houthis bombardé, la bataille de Taïz s'intensifie",
+      "region": "Moyen-Orient",
+      "lieu": "Ras Isa et Taïz, Yémen",
+      "faits": "Le 25 décembre 2026, une frappe aérienne a touché un navire qui tentait de décharger du carburant à Ras Isa, port essentiel pour les zones tenues par les Houthis. La chaîne houthie Al Masirah accuse l'Arabie saoudite et annonce 2 morts et 10 blessés ; la coalition dirigée par Riyad nie avoir visé des civils. Au même moment, les combats font rage autour de Taïz, ville tenue par le gouvernement : les Houthis disent avoir pris le sommet du Jabal Sabr, tandis que l'armée affirme avoir repoussé une offensive à l'est de la ville. Selon un responsable local, plus de 4 000 familles ont fui en 24 heures.",
+      "analyse": "Le Yémen connaît une guerre civile internationalisée : les Houthis sont alignés sur l'Iran, le gouvernement reconnu est soutenu par l'Arabie saoudite. Frapper un port de carburant, c'est viser la logistique de l'adversaire, mais aussi toucher une population qui en dépend. À Taïz, la montagne compte parce qu'elle domine la ville et une route d'approvisionnement : le relief reste un atout militaire. Les bilans viennent des belligérants eux-mêmes, il faut donc toujours préciser qui parle. À retenir : une trêve, comme celle de 2022, peut geler un conflit pendant des années sans le résoudre.",
+      "chapitre": "Faire la guerre, faire la paix",
+      "source": {
+        "nom": "Al Jazeera",
+        "lien": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port"
+      }
+    },
+    {
+      "titre": "Bangladesh : condamnée à mort, Sheikh Hasina annonce son retour pour le 28 décembre",
+      "region": "Asie",
+      "lieu": "Dacca et poste-frontière de Benapole, Bangladesh",
+      "faits": "Le 25 décembre 2026, la Ligue Awami a annoncé que l'ancienne Première ministre Sheikh Hasina, 79 ans, rentrerait d'Inde le 28 décembre au matin par le poste-frontière de Benapole. Elle avait fui en août 2024 après un soulèvement mené par les étudiants, dont la répression a fait jusqu'à 1 400 morts selon l'ONU. Un tribunal du Bangladesh l'a condamnée à mort en novembre 2025 pour avoir ordonné cette répression. Dacca réclame son extradition et a renforcé la frontière, après des affrontements qui ont fait au moins 10 morts la semaine dernière.",
+      "analyse": "Cette affaire pose la question de la justice après la chute d'un régime : comment juger d'anciens dirigeants sans donner l'impression d'une vengeance politique ? Pour ses adversaires, Sheikh Hasina doit répondre de la répression ; pour ses partisans, elle a le droit de rentrer dans son pays. Son parti est interdit et n'a pas participé aux élections de février, ce qui prive une partie des citoyens de représentation. L'Inde est dans une position délicate : la livrer ou la laisser partir aurait dans les deux cas un coût diplomatique. À retenir : une transition politique dépend des élections, mais aussi de la place laissée aux vaincus.",
+      "chapitre": null,
+      "source": {
+        "nom": "Reuters, via GMA News",
+        "lien": "https://www.gmanetwork.com/news/topstories/world/1013743/ousted-bangladeshi-pm-sheikh-hasina-plans-to-return-on-monday-despite-risks/story/"
+      }
+    },
+    {
+      "titre": "RD Congo : au moins 115 morts dans les inondations de Kinshasa",
+      "region": "Afrique",
+      "lieu": "Kinshasa, République démocratique du Congo",
+      "faits": "Des pluies torrentielles ont provoqué à Kinshasa, à partir du lundi 21 décembre 2026, des inondations qui ont fait au moins 115 morts et 12 disparus, selon un rapport du ministère de la Santé. La plupart des victimes, 81, sont mortes entre mercredi et jeudi. Au moins 5 600 foyers sont touchés et 10 établissements de santé endommagés. Le gouverneur Daniel Bumba met en cause des murs effondrés, des glissements de terrain et des rivières en crue ; de fortes pluies sont attendues jusqu'en février au moins.",
+      "analyse": "Une catastrophe dite naturelle a aussi des causes humaines : le risque naît de la rencontre entre un aléa, ici la pluie, et une société vulnérable. À Kinshasa, près de 17 millions d'habitants, la ville a grandi plus vite que ses routes et ses canalisations. Beaucoup d'habitants vivent au bord des rivières, donc dans les zones les plus exposées. Le problème est aussi politique, car la ville avait déjà connu un drame comparable en décembre 2022, avec au moins 120 morts. À retenir : risque = aléa x vulnérabilité, et l'action publique peut surtout réduire la vulnérabilité.",
+      "chapitre": null,
+      "source": {
+        "nom": "Al Jazeera",
+        "lien": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households"
+      }
+    },
+    {
+      "titre": "Chypre du Nord : les partis favorables à la réunification vont gouverner",
+      "region": "Europe",
+      "lieu": "Chypre du Nord",
+      "faits": "Le 25 décembre 2026, la future Première ministre Sila Usar Incirli a annoncé un accord de gouvernement en République turque de Chypre du Nord. Son parti de centre gauche, le CTP, a obtenu 25 des 50 sièges aux élections anticipées de début décembre et s'allie à trois élus d'un autre parti. Pour la première fois depuis 2019, le président, Tufan Erhurman, et la Première ministre seront tous deux favorables à une solution fédérale. Le gouvernement sortant, nationaliste, défendait l'existence de deux États.",
+      "analyse": "Chypre est divisée depuis 1974, quand la Turquie a envahi le nord en réponse à un coup d'État favorable au rattachement à la Grèce. C'est un conflit gelé : on ne s'y bat plus, mais aucun accord de paix ne l'a réglé. Le Nord s'est proclamé indépendant en 1983, mais seule la Turquie le reconnaît : contrôler un territoire ne suffit donc pas pour être admis comme État par les autres. L'enjeu est aussi européen, car la République de Chypre est membre de l'Union européenne. À retenir : ce vote rend le dialogue plus facile, mais les dernières négociations officielles ont échoué en 2017 et le poids d'Ankara reste important.",
+      "chapitre": "Faire la guerre, faire la paix",
+      "source": {
+        "nom": "Al Jazeera",
+        "lien": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government"
+      }
+    }
+  ]
+}
