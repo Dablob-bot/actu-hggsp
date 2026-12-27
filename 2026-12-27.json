@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "date": "2026-12-27",
+  "evenements": [
+    {
+      "titre": "Liban : une frappe israélienne près de Beyrouth tue un haut commandant du Hezbollah",
+      "region": "Moyen-Orient",
+      "lieu": "Dohat al-Hoss, au sud de Beyrouth, Liban",
+      "faits": "Le 26 décembre 2026, une frappe israélienne a touché un appartement à Dohat al-Hoss, juste au sud de Beyrouth. Le 27 décembre, le Hezbollah a confirmé la mort d'un haut commandant, qu'il nomme Mohammad Ali Sharaf, dit Hajj Abu Issa ; de grands médias israéliens parlent de Bilal Abu Issa et le présentent comme le chef d'état-major du mouvement. L'armée israélienne dit avoir voulu écarter une menace immédiate. C'est la première frappe aussi proche de la capitale depuis l'arrivée au pouvoir du Premier ministre israélien Gadi Eisenkot.",
+      "analyse": "Tuer un chef militaire ennemi s'appelle une stratégie de décapitation : elle désorganise l'adversaire, mais ne le fait pas forcément disparaître, car un chef peut être remplacé. Le Hezbollah est à la fois un parti politique et un groupe armé, soutenu par l'Iran. Son désarmement, exigé par Israël, pose la question de la souveraineté du Liban : un État est affaibli quand il n'a pas le monopole de la force. La frappe tombe alors que le mouvement bloque des routes, dont celle de l'aéroport, pour défendre ses armes. À retenir : un changement de gouvernement ne signifie pas toujours un changement de stratégie militaire.",
+      "chapitre": "Faire la guerre, faire la paix",
+      "source": {
+        "nom": "AFP, via Arab News",
+        "lien": "https://www.arabnews.com/middle-east/hezbollah-confirms-death-of-senior-commander-in-israeli-strike-3017873"
+      }
+    },
+    {
+      "titre": "Cuba : Washington déploie des avions en Floride, La Havane exclut toute reddition",
+      "region": "Amériques",
+      "lieu": "Floride, États-Unis, et La Havane, Cuba",
+      "faits": "Le 26 décembre 2026, l'armée américaine a envoyé au moins 22 avions ravitailleurs vers des bases de Floride, selon une analyse de l'AFP. Un navire de guerre américain pouvant servir de base flottante à des forces spéciales a aussi été localisé à environ 50 km de Cuba le 25 décembre. Le commandement américain pour la région refuse de confirmer ou de démentir ces mouvements. Le président cubain, Miguel Díaz-Canel, a répondu qu'il n'y aurait ni reddition ni surprise.",
+      "analyse": "Les avions ravitailleurs permettent à d'autres appareils de voler plus loin et plus longtemps : leur arrivée peut préparer une opération, mais aussi servir à faire pression. C'est la diplomatie coercitive : menacer de la force pour obtenir des concessions sans forcément l'utiliser. Son danger est l'engrenage, car plus la menace est visible, plus il est coûteux de reculer. De son côté, le pouvoir cubain cherche à dissuader en promettant une résistance et à rassembler sa population. À retenir : un déploiement militaire est aussi un message politique, et il ne prouve pas à lui seul qu'une attaque est décidée.",
+      "chapitre": "Faire la guerre, faire la paix",
+      "source": {
+        "nom": "France 24 avec AFP",
+        "lien": "https://www.france24.com/fr/info-en-continu/20261227-les-%C3%A9tats-unis-d%C3%A9ploient-des-avions-pr%C3%A8s-de-cuba-dont-le-pr%C3%A9sident-avertit-qu-elle-ne-se-rendra-pas"
+      }
+    },
+    {
+      "titre": "Tchad : 56 soldats tués dans une attaque de Boko Haram près du lac Tchad",
+      "region": "Afrique",
+      "lieu": "Région du lac Tchad, près de la frontière du Niger, Tchad",
+      "faits": "Le 25 décembre 2026 au soir, l'armée tchadienne a annoncé la mort d'au moins 56 soldats dans une attaque de Boko Haram survenue la veille. La patrouille visée se trouvait près de la frontière avec le Niger et les combats ont duré près de cinq heures. L'armée compte aussi 145 blessés, dont le général qui commande la zone, et affirme avoir tué plus de 200 assaillants. Le 26 décembre, l'Union africaine a demandé une réponse régionale renforcée et coordonnée.",
+      "analyse": "Le bassin du lac Tchad est partagé entre quatre pays : Nigeria, Niger, Cameroun et Tchad. Pour un groupe armé, cette vaste zone de marais et de frontières est un refuge, car il peut passer d'un État à l'autre. Aucune armée ne peut donc agir seule, mais la coopération s'est affaiblie : le Niger a annoncé en mars 2025 son départ de la force régionale commune créée en 2015. C'est une guerre irrégulière, où un groupe non étatique affronte des armées par la surprise et la mobilité. À retenir : face à une menace transfrontalière, la désunion des États profite aux groupes armés.",
+      "chapitre": "Faire la guerre, faire la paix",
+      "source": {
+        "nom": "Al Jazeera",
+        "lien": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
+      }
+    },
+    {
+      "titre": "Serbie : une présidentielle anticipée pour tourner la page Vucic",
+      "region": "Europe",
+      "lieu": "Serbie",
+      "faits": "Le 27 décembre 2026, plus de 6,4 millions de Serbes sont appelés à élire leur président. Le favori est Radomir Saicic, professeur de chimie de 65 ans, soutenu par la Liste étudiante, qui a gagné 140 des 250 sièges du Parlement en octobre. Il affronte le ministre de l'Intérieur sortant, Ivica Dacic, et l'homme d'affaires Bogoljub Karic ; le parti de l'ancien président Aleksandar Vucic ne présente et ne soutient personne. Le vote est assombri par les explosions du 12 décembre dans une usine d'explosifs près de Belgrade, qui ont fait au moins 20 morts : selon le New York Times, le renseignement américain y voit la main de Moscou, qui dément, et les autorités serbes n'ont pas encore établi la cause.",
+      "analyse": "Tout est parti de l'effondrement de l'auvent de la gare de Novi Sad en novembre 2024, qui a tué 16 personnes et déclenché un mouvement étudiant contre la corruption. Ce mouvement social est devenu une force électorale : il est passé de la rue aux institutions. Le président serbe a un rôle surtout honorifique, mais il commande les armées et propose le Premier ministre : gagner ce poste renforcerait donc la nouvelle majorité. L'affaire de l'usine montre aussi que des soupçons d'ingérence étrangère peuvent peser sur une campagne, même sans preuve publique. À retenir : une alternance démocratique se joue dans les urnes, mais elle se prépare souvent dans la société.",
+      "chapitre": null,
+      "source": {
+        "nom": "Al Jazeera",
+        "lien": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts"
+      }
+    },
+    {
+      "titre": "RD Congo : l'épidémie d'Ebola dépasse les 7 000 morts",
+      "region": "Afrique",
+      "lieu": "République démocratique du Congo, notamment le Nord-Kivu",
+      "faits": "Le 26 décembre 2026, le gouvernement congolais a porté le bilan de l'épidémie d'Ebola à 7 021 morts, pour près de 14 000 cas confirmés dans huit provinces. Déclarée le 15 mai, cette épidémie est la pire de l'histoire du pays. Elle est due au variant Bundibugyo, contre lequel il n'existe ni vaccin ni traitement. Le taux de mortalité a dépassé 50 % en décembre, et 60 % dans certaines zones comme Beni, au Nord-Kivu.",
+      "analyse": "Une épidémie est aussi un fait politique : pour la freiner, il faut des moyens, un accès aux malades et la confiance de la population. Or les experts citent ici le manque d'argent, la méfiance envers les centres de soins et l'insécurité. Quand un État contrôle mal une partie de son territoire, soigner et suivre les malades devient beaucoup plus difficile. L'absence de vaccin rappelle que la recherche dépend de choix et de financements, et pas seulement des besoins. À retenir : la santé est un bien commun mondial, car un virus ne s'arrête pas aux frontières.",
+      "chapitre": null,
+      "source": {
+        "nom": "France 24 avec Reuters",
+        "lien": "https://www.france24.com/fr/afrique/20261226-%C3%A9pid%C3%A9mie-ebola-plus-7-000-morts-14-000-cas-confirm%C3%A9s-r%C3%A9publique-d%C3%A9mocratique-du-congo"
+      }
+    }
+  ]
+}
