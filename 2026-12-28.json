@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "date": "2026-12-28",
+  "evenements": [
+    {
+      "titre": "Bangladesh : un policier tué dans des émeutes à la veille du retour annoncé de Sheikh Hasina",
+      "region": "Asie",
+      "lieu": "Jessore et poste-frontière de Benapole, Bangladesh",
+      "faits": "Le 27 décembre 2026, un policier a été tué à Jessore, district voisin de l'Inde ; la police accuse des partisans de la Ligue Awami d'avoir lancé des cocktails Molotov et ouvert le feu. Le parti de l'ancienne Première ministre Sheikh Hasina, exilée en Inde, a annoncé qu'elle tenterait de rentrer le 28 décembre par Benapole. Le procureur en chef, Aminul Islam, prévient qu'elle serait arrêtée immédiatement : elle a été condamnée à mort par contumace l'an dernier pour crimes contre l'humanité, une accusation qu'elle rejette. Selon la police et des associations de défense des droits, au moins 26 personnes ont été tuées depuis la mi-novembre, quand elle a annoncé vouloir revenir.",
+      "analyse": "Revenir malgré une condamnation à mort est un pari politique : selon l'analyste Akbar Hossain, Sheikh Hasina joue sa survie et celle de son parti. Le gouvernement de Tarique Rahman est face à un dilemme : l'arrêter peut enflammer ses partisans, la laisser libre ferait douter de la justice. L'affaire est aussi diplomatique, car le chef du gouvernement du Bengale-Occidental, un État indien, a promis de la protéger jusqu'à la frontière. Un procès par contumace, c'est-à-dire en l'absence de l'accusé, nourrit en plus le débat sur l'équité du jugement. À retenir : juger un ancien dirigeant est à la fois un acte de justice et une épreuve pour la stabilité de l'État.",
+      "chapitre": null,
+      "source": {
+        "nom": "Al Jazeera",
+        "lien": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return"
+      }
+    },
+    {
+      "titre": "Puces électroniques : Trump refuse de signer la loi visant la Chine, mais la laisse passer",
+      "region": "Amériques",
+      "lieu": "Washington, États-Unis",
+      "faits": "Le 27 décembre 2026, Donald Trump a annoncé qu'il ne signerait pas la loi limitant l'accès de la Chine aux puces avancées, qu'il juge mauvaise et dangereuse pour son pays. Il n'y met pas non plus son veto : le texte devrait donc entrer en vigueur automatiquement début janvier. Le Congrès l'avait adopté sans opposition, avec 331 voix contre 0 à la Chambre des représentants. La loi prévoit un mécanisme pour vérifier que les puces ne sont pas détournées et porte certaines amendes de 300 000 à 1,2 million de dollars ; Pékin menace de riposter.",
+      "analyse": "Cet épisode illustre la séparation des pouvoirs aux États-Unis : le président peut signer une loi, y opposer son veto ou la laisser passer sans la signer. Face à un Congrès unanime, un veto aurait eu peu de chances de tenir ; Donald Trump marque donc son désaccord sans bloquer le texte. Deux visions s'opposent : le Congrès donne la priorité à la sécurité et à l'avance technologique, le président met en avant le commerce, notamment les achats agricoles chinois. Les puces servent à l'intelligence artificielle : contrôler leur circulation, c'est contrôler l'accès à une connaissance stratégique. À retenir : la politique étrangère d'une démocratie se décide aussi dans les rapports de force internes.",
+      "chapitre": "L'enjeu de la connaissance",
+      "source": {
+        "nom": "Al Jazeera",
+        "lien": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
+      }
+    },
+    {
+      "titre": "Ukraine : au moins 13 morts dans des attaques russes, Kiev vise une usine de missiles",
+      "region": "Europe",
+      "lieu": "Régions de Donetsk, Kharkiv, Mykolaïv et Kiev, Ukraine",
+      "faits": "Des attaques russes ont fait au moins 13 morts en Ukraine, selon un bilan des autorités locales publié le 27 décembre 2026, dont quatre dans la région de Donetsk et quatre dans celle de Kharkiv. Selon Volodymyr Zelensky, la Russie a lancé en une semaine plus de 1 750 drones d'attaque et près de 1 000 bombes aériennes guidées, trêve de Noël comprise. Il affirme aussi que l'Ukraine a frappé en Russie une usine de composants pour les missiles Iskander et Kinjal, uniquement avec des missiles de fabrication ukrainienne. Le même jour, Vladimir Poutine a dit espérer la paix en Ukraine, le plus tôt possible.",
+      "analyse": "La Russie mène une guerre d'usure : l'envoi massif de drones et de bombes cherche à épuiser les défenses et la population. L'Ukraine répond en visant l'industrie d'armement, c'est-à-dire la capacité de l'adversaire à continuer la guerre. Utiliser ses propres missiles est aussi un enjeu de souveraineté : Kiev dépend alors moins des autorisations et des stocks de ses alliés. Le contraste entre les frappes et les paroles de paix rappelle qu'un discours diplomatique peut accompagner la guerre sans l'arrêter. À retenir : on peut parler de paix et se battre en même temps, pour arriver en position de force à la négociation.",
+      "chapitre": "Faire la guerre, faire la paix",
+      "source": {
+        "nom": "Al Jazeera",
+        "lien": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"
+      }
+    },
+    {
+      "titre": "Yémen : au moins 18 morts sur un marché près de Taïz, les deux camps s'accusent",
+      "region": "Moyen-Orient",
+      "lieu": "Gouvernorat de Taïz, Yémen",
+      "faits": "Le 27 décembre 2026, au moins 18 personnes ont été tuées sur un marché du gouvernorat de Taïz. Al Masirah, la chaîne des Houthis, accuse une frappe saoudienne. Les forces gouvernementales, soutenues par Riyad, affirment au contraire qu'un missile balistique tiré par les Houthis est tombé sur le marché ; l'Arabie saoudite n'a pas réagi dans l'immédiat. Les combats ont repris en juillet, après plusieurs années de calme relatif liées à la trêve de 2022, et les Houthis cherchent à prendre la ville de Taïz.",
+      "analyse": "Le premier réflexe à avoir est de comparer les versions : chaque camp est à la fois acteur du conflit et source d'information. La guerre se joue aussi dans les récits, car faire porter à l'autre la mort de civils affaiblit sa légitimité. Le droit international humanitaire impose de distinguer les civils des combattants, mais établir une responsabilité demande une enquête indépendante, difficile en pleine bataille. Le conflit est aussi régional : les Houthis sont alignés sur l'Iran, le gouvernement est soutenu par l'Arabie saoudite. À retenir : dans une guerre, un bilan ou une accusation doit toujours être attribué à celui qui l'annonce.",
+      "chapitre": "Faire la guerre, faire la paix",
+      "source": {
+        "nom": "Reuters, via Al-Monitor",
+        "lien": "https://www.al-monitor.com/originals/2026/12/least-18-killed-saudi-strike-yemen-houthi-run-tv-reports"
+      }
+    },
+    {
+      "titre": "Serbie : Radomir Saicic, soutenu par les étudiants, revendique une large victoire",
+      "region": "Europe",
+      "lieu": "Serbie",
+      "faits": "Le 27 décembre 2026, le professeur de chimie Radomir Saicic a revendiqué la victoire à la présidentielle serbe. Son mouvement, la Liste étudiante, lui attribue 86,6 % des voix ; l'observatoire indépendant CRTA l'estime à 83,7 %, et la commission électorale n'avait pas encore publié de résultats définitifs. La participation est estimée à 33,2 %, contre près de 69 % aux législatives d'octobre. Le parti de l'ancien président Aleksandar Vucic avait boycotté le vote ; un gouvernement dirigé par Dejan Soskic est attendu en janvier.",
+      "analyse": "Le score est écrasant, mais deux électeurs sur trois environ n'ont pas voté : la victoire est légale, sa légitimité peut être discutée. Le boycott est une arme politique, car il permet à un parti de contester la portée d'un vote sans risquer d'y être battu. Avec la présidence et 140 des 250 sièges du Parlement, la Liste étudiante passe de la contestation à la responsabilité de gouverner. Elle devra aussi se situer entre l'Union européenne, à laquelle la Serbie est candidate, et la Russie, dont Belgrade est resté proche. À retenir : pour juger une élection, il faut regarder le résultat et la participation.",
+      "chapitre": null,
+      "source": {
+        "nom": "Al Jazeera",
+        "lien": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election"
+      }
+    }
+  ]
+}
