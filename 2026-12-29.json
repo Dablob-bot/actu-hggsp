@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "date": "2026-12-29",
+  "evenements": [
+    {
+      "titre": "Cuba : les États-Unis bombardent le port de La Havane, l'île rompt ses relations avec Washington",
+      "region": "Amériques",
+      "lieu": "La Havane, Cuba",
+      "faits": "Dans la nuit du 27 au 28 décembre 2026, l'armée américaine a bombardé le port de La Havane : selon l'AFP, c'est sa première intervention militaire à Cuba depuis 1961. Donald Trump affirme que l'île détenait et développait des armes très sophistiquées ; Cuba nie toute intention hostile et a rompu ses relations diplomatiques avec Washington. L'Union européenne, le Royaume-Uni, la Chine et la Russie dénoncent une violation du droit international, tandis que la Colombie et l'Argentine approuvent la frappe. Le Conseil de sécurité de l'ONU doit se réunir en urgence le 29 décembre, à la demande de Moscou et de Pékin.",
+      "analyse": "La Charte de l'ONU interdit le recours à la force entre États, sauf légitime défense ou accord du Conseil de sécurité : c'est pourquoi la menace invoquée par Washington est au centre du débat. Le Conseil a peu de chances de condamner la frappe, car les États-Unis y ont un droit de veto. Rompre les relations diplomatiques est un geste politique fort, mais il rend aussi le dialogue plus difficile. Les réactions opposées en Amérique latine montrent que la région n'est pas un bloc uni face à Washington. À retenir : le droit international fixe des règles, mais son application dépend beaucoup des rapports de force.",
+      "chapitre": "Faire la guerre, faire la paix",
+      "source": {
+        "nom": "France 24 avec AFP",
+        "lien": "https://www.france24.com/fr/info-en-continu/20261229-cuba-sous-la-menace-de-nouvelles-frappes-am%C3%A9ricaines"
+      }
+    },
+    {
+      "titre": "Missile abattu en Finlande : Poutine reconnaît une défaillance technique et s'excuse, selon Helsinki",
+      "region": "Europe",
+      "lieu": "Helsinki et Pyhäjärvi, Finlande",
+      "faits": "Le 28 décembre 2026, Vladimir Poutine a téléphoné au président finlandais Alexander Stubb. Selon la présidence finlandaise, il a reconnu qu'un missile de croisière russe était entré dans l'espace aérien du pays à cause d'une défaillance technique et a présenté ses excuses. Ce missile Kh-101, chargé d'explosifs, avait été abattu le 23 décembre à Pyhäjärvi, dans le centre de la Finlande. Alexander Stubb a rappelé la gravité de l'intrusion et averti qu'elle ne devait jamais se reproduire.",
+      "analyse": "Entre États rivaux, un accident peut être pris pour une attaque : garder un contact direct entre dirigeants sert à éviter ce malentendu. En parlant de panne, Moscou écarte l'idée d'un acte volontaire et fait baisser la tension avec un pays membre de l'Otan. La Finlande reste ferme sur sa souveraineté, car l'espace aérien fait partie du territoire d'un État. Il faut noter que ce récit de l'appel vient d'Helsinki : en diplomatie, chaque camp choisit ce qu'il rend public. À retenir : la désescalade consiste à réduire un risque de conflit, sans faire disparaître la rivalité.",
+      "chapitre": "Faire la guerre, faire la paix",
+      "source": {
+        "nom": "France 24 avec AFP",
+        "lien": "https://www.france24.com/fr/europe/20261228-finlande-poutine-admet-d%C3%A9faillance-technique-apr%C3%A8s-missile-russe-abattu-russie-guerre"
+      }
+    },
+    {
+      "titre": "Soudan : Khartoum déclare l'Éthiopie État agresseur, des milliers d'habitants fuient la frontière",
+      "region": "Afrique",
+      "lieu": "État de Gedaref, est du Soudan",
+      "faits": "Le 27 décembre 2026, le Conseil de sécurité et de défense du Soudan a déclaré l'Éthiopie État agresseur, en l'accusant de soutenir les paramilitaires des Forces de soutien rapide (FSR). Un conseiller du Premier ministre éthiopien dément que l'attaque du 25 décembre sur Gallabat soit partie de son pays, tout en admettant une présence passée des FSR. Le 28 décembre, l'Organisation internationale pour les migrations a compté 3 550 nouveaux déplacés en deux jours dans l'État de Gedaref. Le même jour, le secrétaire général de l'ONU, Antonio Guterres, a demandé l'arrêt immédiat des combats et des attaques transfrontalières.",
+      "analyse": "Qualifier un voisin d'État agresseur est un acte politique et juridique : Khartoum veut obtenir une réaction de l'ONU et de l'Union africaine. Le risque est de passer d'une guerre civile à une guerre entre États. Les frontières poreuses compliquent tout, car il est difficile de prouver si un pays aide un groupe armé ou s'il ne contrôle pas son territoire. Les habitants qui fuient sans quitter le Soudan sont des déplacés internes, et non des réfugiés, qui eux ont franchi une frontière. À retenir : une guerre civile s'internationalise quand des pays voisins y sont mêlés, ou accusés de l'être.",
+      "chapitre": "Faire la guerre, faire la paix",
+      "source": {
+        "nom": "Al Jazeera",
+        "lien": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise"
+      }
+    },
+    {
+      "titre": "Bangladesh : Sheikh Hasina refoulée à la frontière, au moins neuf morts dans le pays",
+      "region": "Asie",
+      "lieu": "Poste-frontière de Petrapole-Benapole, entre l'Inde et le Bangladesh",
+      "faits": "Le 28 décembre 2026, l'ancienne Première ministre Sheikh Hasina, 79 ans, a tenté de rentrer au Bangladesh depuis l'Inde, pour la première fois depuis son exil en 2024. Après près de 90 minutes d'attente au poste de Petrapole, elle a dû renoncer : elle accuse les autorités d'avoir fermé la grille et placé des camions et des conteneurs en travers du passage. Au moins neuf personnes, dont un policier, ont été tuées ce jour-là dans des affrontements à travers le pays. Elle promet de réessayer le mois prochain, mais son fils, Sajeeb Wazed, juge une nouvelle tentative inutile tant que le gouvernement n'a pas changé.",
+      "analyse": "Condamnée à mort dans son pays, Sheikh Hasina a transformé son retour en épreuve de force, devant ses partisans et la presse. En la bloquant, Dacca évite d'avoir à l'arrêter et à gérer un procès explosif, mais laisse la question de la justice sans réponse. Elle est arrivée dans un hélicoptère des gardes-frontières indiens, ce qui donne à l'affaire une dimension diplomatique entre les deux voisins. Son parti est interdit et a été exclu des élections de février : une partie de l'opposition s'exprime donc hors des institutions. À retenir : une frontière est aussi un outil politique, car elle permet à un État de choisir qui entre.",
+      "chapitre": null,
+      "source": {
+        "nom": "Al Jazeera",
+        "lien": "https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile"
+      }
+    },
+    {
+      "titre": "Yémen : le général qui dirigeait la bataille de Taïz contre les Houthis a été tué",
+      "region": "Moyen-Orient",
+      "lieu": "Taïz, Yémen",
+      "faits": "Le 28 décembre 2026, la présidence du Yémen a annoncé la mort du général Hamdi Shukri, tué à Taïz alors qu'il dirigeait la bataille pour briser le siège de la ville. Elle n'a pas précisé les circonstances ; les Houthis affirment l'avoir tué la veille dans une opération ciblée, grâce à des sources privées. Il commandait la quatrième région militaire, qui comprend Taïz et le détroit de Bab el-Mandeb, et avait survécu à un attentat à la voiture piégée à Aden en janvier. Les Houthis disent aussi avoir compté 204 frappes de la coalition menée par l'Arabie saoudite en 24 heures, un chiffre que celle-ci n'a pas commenté dans l'immédiat.",
+      "analyse": "La mort d'un chef peut désorganiser une armée et toucher son moral, surtout en pleine bataille. Mais elle peut aussi en faire un symbole : le pouvoir l'a décoré et promu à titre posthume, ce qui sert à mobiliser les combattants. En parlant de sources privées, les Houthis laissent entendre qu'ils ont des informateurs chez l'adversaire : c'est aussi une guerre du renseignement et de la peur. La zone qu'il commandait est stratégique, car le détroit de Bab el-Mandeb relie la mer Rouge à l'océan Indien. À retenir : une guerre locale peut avoir un enjeu mondial quand elle se déroule près d'une grande route maritime.",
+      "chapitre": "Faire la guerre, faire la paix",
+      "source": {
+        "nom": "Al Jazeera",
+        "lien": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz"
+      }
+    }
+  ]
+}
