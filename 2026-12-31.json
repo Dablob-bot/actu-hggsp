@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "date": "2026-12-31",
+  "evenements": [
+    {
+      "titre": "Ormuz : de nouveaux pétroliers en feu, Trump étudie une reprise de la guerre contre l'Iran",
+      "region": "Moyen-Orient",
+      "lieu": "Détroit d'Ormuz",
+      "faits": "Le 31 décembre 2026, Al Jazeera rapporte que des pétroliers ont pris feu dans le détroit d'Ormuz après avoir heurté des mines. Selon la marine iranienne, un sixième navire a brûlé en 24 heures. Donald Trump a réuni son équipe de sécurité nationale à Mar-a-Lago, en Floride, pour examiner une éventuelle reprise des grandes opérations militaires contre l'Iran. Par ailleurs, la coalition menée par l'Arabie saoudite signale qu'un projectile tiré par les Houthis est tombé à Jazan, en territoire saoudien, sans préciser les dégâts.",
+      "analyse": "Un détroit est un passage maritime étroit : le bloquer ou le rendre dangereux suffit à perturber le commerce mondial. Celui d'Ormuz relie le golfe Persique à l'océan Indien et voit passer une grande partie du pétrole exporté par la région. La mine est une arme peu coûteuse, qui permet à un pays plus faible de gêner une grande puissance. Le décompte des navires vient de la marine iranienne, qui est partie au conflit : il faut donc le lui attribuer. À retenir : contrôler un point de passage stratégique donne un pouvoir bien plus grand que sa taille.",
+      "chapitre": "Faire la guerre, faire la paix",
+      "source": {
+        "nom": "Al Jazeera",
+        "lien": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines"
+      }
+    },
+    {
+      "titre": "Ukraine : la trêve du Nouvel An commence après une journée de frappes meurtrières",
+      "region": "Europe",
+      "lieu": "Ukraine et région russe de Koursk",
+      "faits": "Une trêve de 48 heures entre la Russie et l'Ukraine a commencé le 30 décembre 2026 à 21 h 01 GMT. Quelques heures plus tôt, des frappes ukrainiennes avaient fait 18 morts et 40 blessés à Lgov, dans la région russe de Koursk, selon son gouverneur. Volodymyr Zelensky accuse Moscou d'avoir lancé plus de 50 missiles et environ 350 drones ; plus de 400 000 familles ukrainiennes ont été privées d'électricité, selon les autorités du pays. Les deux camps ont aussi échangé 350 prisonniers de guerre chacun, et le Kremlin évoque de nouvelles négociations à Abou Dhabi dès janvier.",
+      "analyse": "C'est la deuxième des trois trêves prévues pour les fêtes sous l'égide des États-Unis, et aucune avancée vers une paix durable n'en est sortie pour l'instant. Une trêve est une pause limitée dans le temps, alors qu'un traité de paix règle les causes du conflit. L'échange de prisonniers montre que deux ennemis peuvent coopérer sur un sujet humanitaire précis. Le rôle de médiateur donne aussi de l'influence à Washington, car il pèse sur le calendrier et les conditions des discussions. À retenir : négocier et combattre ne s'excluent pas, et chacun cherche à arriver en position de force.",
+      "chapitre": "Faire la guerre, faire la paix",
+      "source": {
+        "nom": "France 24 avec AFP",
+        "lien": "https://www.france24.com/fr/europe/20261230-d%C3%A9but-de-la-tr%C3%AAve-du-nouvel-an-entre-la-russie-et-l-ukraine-apr%C3%A8s-de-nouvelles-frappes-meurtri%C3%A8res"
+      }
+    },
+    {
+      "titre": "Soudan : des drones frappent un hôtel à Gedaref, un caméraman d'Al Jazeera tué",
+      "region": "Afrique",
+      "lieu": "Gedaref, est du Soudan",
+      "faits": "Le 31 décembre 2026, des drones ont frappé un hôtel de Gedaref, dans l'est du Soudan, près de la frontière éthiopienne. Al Jazeera a annoncé la mort de son caméraman Al-Tayeb Hassan, qui couvrait la guerre civile ; une source sécuritaire citée par l'AFP signale aussi plusieurs blessés. L'article ne dit pas qui a lancé les drones. Selon l'ONU, plus de 55 000 réfugiés venus de pays voisins et 150 000 déplacés sont menacés dans cette zone.",
+      "analyse": "Gedaref avait longtemps été épargnée par le pire de la guerre : l'attaque montre que le conflit entre l'armée et les Forces de soutien rapide gagne de nouveaux territoires. Le drone permet de frapper loin du front, si bien qu'une ville refuge peut devenir une cible. En droit international humanitaire, les journalistes sont des civils et doivent être protégés. Quand ils sont tués ou empêchés de travailler, il devient plus difficile d'établir les faits et les responsabilités. À retenir : informer sur une guerre est aussi un enjeu de la guerre.",
+      "chapitre": "Faire la guerre, faire la paix",
+      "source": {
+        "nom": "France 24 avec AFP",
+        "lien": "https://www.france24.com/fr/afrique/20261231-soudan-cameraman-al-jazeera-tue-dans-attaque-de-drones-gedaref-ethiopie-guerre-frontiere"
+      }
+    },
+    {
+      "titre": "Turquie : Ankara renonce aux missiles russes S-400 et espère retrouver les avions F-35",
+      "region": "Moyen-Orient",
+      "lieu": "Ankara, Turquie",
+      "faits": "Le 30 décembre 2026, le ministère turc de la Défense a confirmé que les systèmes antimissiles russes S-400 avaient été retirés du pays, sans dire où ils étaient partis. Leur achat, en 2017, avait provoqué la colère de Washington, qui avait exclu la Turquie du programme d'avions de combat F-35 et pris des sanctions en 2020. Les États-Unis craignaient que la Russie accède ainsi à des données sensibles sur leurs avions. La levée des sanctions dépend du Congrès américain, qui reprend ses travaux le 3 janvier.",
+      "analyse": "La Turquie est membre de l'Otan, mais elle avait acheté des armes à la Russie, principal rival de l'alliance : elle cherchait à garder une marge de manœuvre entre les deux camps. Acheter une arme n'est pas un simple achat, car cela crée une dépendance durable pour l'entretien, les pièces et les données. En excluant Ankara du F-35, Washington a utilisé la technologie comme moyen de pression. La Turquie a réagi en développant son propre avion, le KAAN, pour gagner en autonomie. À retenir : le commerce des armes est un outil de diplomatie, qui révèle et façonne les alliances.",
+      "chapitre": null,
+      "source": {
+        "nom": "France 24 avec AFP",
+        "lien": "https://www.france24.com/fr/asie-pacifique/20261230-la-turquie-renonce-aux-s-400-russes-%C3%A0-l-origine-d-un-diff%C3%A9rend-avec-washington"
+      }
+    },
+    {
+      "titre": "Cuba : Trump réunit ses alliés latino-américains, mais leur soutien reste mitigé",
+      "region": "Amériques",
+      "lieu": "Mar-a-Lago, Floride, États-Unis",
+      "faits": "Le 29 décembre 2026, au lendemain des frappes américaines sur Cuba, Donald Trump a reçu en Floride les représentants de 14 pays du Bouclier des Amériques, une alliance militaire conservatrice fondée en mars. La moitié des chefs d'État invités ne sont pas venus et se sont fait représenter. Tous les participants ont signé une déclaration de soutien au peuple cubain, mais seules l'Argentine et la Colombie ont nettement appuyé les frappes ; le Chili a appelé à la prudence et au dialogue. Le Brésil et le Mexique, qui n'étaient pas invités, ont condamné l'intervention et publié un texte commun avec le Canada.",
+      "analyse": "Donald Trump invoque la doctrine Monroe, formulée au XIXe siècle, qui fait du continent américain une zone d'influence des États-Unis. Une alliance ne garantit pas un accord sur tout : beaucoup de pays signent un texte prudent sans approuver clairement la force. Se faire représenter est un signal diplomatique discret, qui permet de prendre ses distances sans rompre. En face, le Brésil, le Mexique et le Canada s'appuient sur la Charte de l'ONU et défendent la souveraineté des États. À retenir : une grande puissance peut agir seule, mais elle a besoin d'alliés pour paraître légitime.",
+      "chapitre": "Faire la guerre, faire la paix",
+      "source": {
+        "nom": "France 24",
+        "lien": "https://www.france24.com/fr/am%C3%A9riques/20261230-frappes-cuba-mar-a-lago-trump-obtient-soutien-mitig%C3%A9-ses-alli%C3%A9s-am%C3%A9rique-latine"
+      }
+    }
+  ]
+}
