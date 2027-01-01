@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "date": "2027-01-01",
+  "evenements": [
+    {
+      "titre": "Ukraine : trêve du Nouvel An globalement respectée, mais un enfant tué par un drone à Kharkiv",
+      "region": "Europe",
+      "lieu": "Kharkiv, Ukraine",
+      "faits": "Le 31 décembre 2026, au premier jour de la trêve de 48 heures négociée par les États-Unis, le maire de Kharkiv, Igor Terekhov, a annoncé la mort d'un enfant dans une voiture touchée par un drone russe. Les deux camps s'accusent : la Russie dénonce 420 violations ukrainiennes, tandis que l'état-major ukrainien compte 3 940 violations russes, surtout par drones. Le même jour, Moscou et Kiev ont chacun libéré 350 prisonniers de guerre.",
+      "analyse": "Une trêve suspend les combats pour un temps limité, alors qu'un traité de paix règle le conflit. Chaque camp compte les violations de l'autre pour se présenter comme celui qui respecte sa parole. L'échange de prisonniers est une mesure de confiance : il montre que des ennemis peuvent négocier sur un point précis sans s'accorder sur les territoires. Le rôle de Washington illustre la médiation d'une grande puissance, qui peut obtenir des gestes sans forcément obtenir la paix.",
+      "chapitre": "Faire la guerre, faire la paix",
+      "source": {
+        "nom": "France 24",
+        "lien": "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors"
+      }
+    },
+    {
+      "titre": "Liban : le mandat des Casques bleus de la FINUL prend fin après près de cinquante ans",
+      "region": "Moyen-Orient",
+      "lieu": "Sud du Liban",
+      "faits": "Le mandat de la Force intérimaire des Nations unies au Liban (FINUL), déployée en 1978, a pris fin le 31 décembre 2026. La veille, le secrétaire général de l'ONU, Antonio Guterres, avait salué une mission qui a sauvé d'innombrables vies, et demandé le retrait des forces israéliennes ainsi que le désarmement de tous les groupes armés. L'ONU autorise les Casques bleus à poursuivre certaines tâches jusqu'à la fin de 2027, comme l'aide au déminage et la liaison entre les armées libanaise et israélienne. La force compte environ 7 500 personnes.",
+      "analyse": "Les Casques bleus incarnent la sécurité collective : des États confient à l'ONU une mission de paix commune. Mais une force de maintien de la paix s'interpose, elle n'impose pas la paix à des acteurs qui la refusent. Son départ fait peser davantage de responsabilités sur l'armée libanaise, face à Israël et au Hezbollah, un groupe armé non étatique. À retenir : une mission dite intérimaire a duré près d'un demi-siècle, signe d'un conflit gelé plutôt que résolu.",
+      "chapitre": "Faire la guerre, faire la paix",
+      "source": {
+        "nom": "France 24 avec AFP",
+        "lien": "https://www.france24.com/en/middle-east/20261231-guterres-hails-un-peacekeepers-in-lebanon-before-mandate-expires"
+      }
+    },
+    {
+      "titre": "Somalie : Mogadiscio s'alarme de l'interdiction américaine des transferts d'argent",
+      "region": "Afrique",
+      "lieu": "Mogadiscio, Somalie",
+      "faits": "Le 31 décembre 2026, le gouvernement somalien a exprimé sa grave préoccupation après un décret de Donald Trump, signé la veille, qui interdit les transferts de fonds des États-Unis vers la Somalie. Le président américain affirme que cet argent finit souvent entre les mains d'escrocs, de criminels et de djihadistes. Mogadiscio répond que ces sommes, gagnées légalement, paient la nourriture, le logement, la santé et l'école. Selon la banque centrale somalienne, elles représentaient environ 24 % du PIB en 2025.",
+      "analyse": "Les transferts de la diaspora sont l'argent que les émigrés envoient à leurs proches : ils relient migrations et développement. Pour un État fragile, en dépendre est une vulnérabilité, car une décision prise à l'étranger peut toucher des millions de familles. Washington utilise ici une arme économique au nom de la lutte contre le terrorisme. Le risque, selon Mogadiscio, est de pousser ces échanges vers des circuits informels, plus difficiles à contrôler.",
+      "chapitre": null,
+      "source": {
+        "nom": "AFP, via France 24",
+        "lien": "https://www.france24.com/en/live-news/20261231-somalia-expresses-grave-concern-over-us-remittances-ban"
+      }
+    },
+    {
+      "titre": "États-Unis : une loi interdit les voitures chinoises pendant au moins 15 ans",
+      "region": "Amériques",
+      "lieu": "Washington, États-Unis",
+      "faits": "Le 31 décembre 2026, la Maison Blanche a annoncé que Donald Trump avait signé une loi interdisant l'importation, la fabrication et la vente aux États-Unis de véhicules liés à la Chine, pour au moins 15 ans. Le texte vise aussi les technologies automobiles chinoises. Le Congrès l'avait adopté le 17 décembre avec un large soutien des deux partis. Pékin a exprimé sa ferme opposition et accuse Washington d'élargir abusivement la notion de sécurité nationale.",
+      "analyse": "Le protectionnisme consiste à protéger ses producteurs de la concurrence étrangère. Ici, il s'appuie sur un argument de sécurité : une voiture connectée recueille des données, ce qui en fait un objet stratégique. Le vote des deux partis montre que la rivalité avec la Chine fait consensus à Washington. On parle de géoéconomie quand le commerce et la technologie deviennent des instruments de puissance. De lourds droits de douane fermaient déjà presque ce marché : la loi rend cette fermeture plus durable.",
+      "chapitre": null,
+      "source": {
+        "nom": "France 24 avec AFP",
+        "lien": "https://www.france24.com/en/business/20261231-trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years"
+      }
+    },
+    {
+      "titre": "Pakistan : l'armée annonce la mort de 23 soldats dans deux provinces proches de l'Afghanistan",
+      "region": "Asie",
+      "lieu": "Baloutchistan et Khyber Pakhtunkhwa, Pakistan",
+      "faits": "Le 31 décembre 2026, l'armée pakistanaise a annoncé la mort de 23 soldats et de 45 combattants dans deux provinces. Dix-huit soldats ont été tués à Ani, au Baloutchistan, près de la frontière afghane, lors de l'attaque d'un poste avec des drones armés ; cinq autres sont morts au Waziristan du Sud. L'Armée de libération du Baloutchistan, séparatiste, dit avoir attaqué deux positions militaires. Islamabad accuse Kaboul d'abriter des combattants et l'Inde de soutenir des groupes armés, ce que les deux pays démentent.",
+      "analyse": "Le Pakistan affronte deux menaces différentes : des séparatistes baloutches, qui contestent le territoire de l'État, et les talibans pakistanais, qui contestent son régime. C'est une guerre asymétrique, entre une armée régulière et des groupes plus faibles qui misent sur la surprise. Les drones armés, autrefois réservés aux États, réduisent cet écart de moyens. En accusant ses voisins, Islamabad donne une dimension régionale à un conflit intérieur.",
+      "chapitre": "Faire la guerre, faire la paix",
+      "source": {
+        "nom": "Al Jazeera",
+        "lien": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces"
+      }
+    }
+  ]
+}
